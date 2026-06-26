@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ScholarSync</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>🎓 ScholarSync</h2>
+  <ul>
+    <li onclick="showCourses()">Dashboard</li>
+    <li onclick="showCourses()">Add Student</li>
+    <li onclick="showCourses()">View Student</li>
+    <li onclick="showCourses()">Update</li>
+    <li onclick="showCourses()">Delete</li>
+    <li onclick="showCourses()">Setting</li>
+    <li onclick="showCourses()">Logout</li>
+  </ul>
+</div>
+
+<div class="main">
+
+  <div class="topbar">
+    <input placeholder="Search...">
+    <div class="profile">Admin</div>
+  </div>
+
+  <h1 id="title">Courses</h1>
+
+  <div class="button-group">
+    <button class="btn" onclick="addCourse()">+ Add Course</button>
+    <button class="btn" onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <div id="container"></div>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2>Add Student</h2>
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <input id="phone" placeholder="Phone">
+    <button onclick="submitStudent()">Submit</button>
+  </div>
+</div>
+
+
+</body>
+<script src="./script.js"></script>
+</html>
